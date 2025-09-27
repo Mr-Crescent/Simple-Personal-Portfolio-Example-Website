@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: teal;
+}
+
+.introduction {
+    background-image: url(./img/Bg\ -\ 20.jpg);
+    background-size: cover;
+}
+
+.logo {
+    color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    margin-left: 0.5em;
+    margin-top: 0.3em;
+}
+
+nav > ul > li > a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+nav > img {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    padding-bottom: 1em;
+}
+
+.hamburger {
+    width: 10%;
+    height: 10%;
+    margin-top: 1.2em;
+}
+
+nav > ul > li {
+    list-style-type: none;
+    margin-bottom: 2em;
+    margin-left: 2em;
+    margin-top: 0.5em;
+    margin-right: 0.5em;
+}
+
+nav > ul > li > a:hover {
+    color: red;
+    transition: 500ms;
+    transform: scale(2.5);
+}
+
+nav {
+    display: none;
+    background-color: rgb(57, 50, 50);
+    border-bottom-left-radius: 15px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.introduction-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4em;
+    padding-bottom: 2em;
+    line-height: 5em;
+}
+
+.introduction-2 > h4 {
+    color: yellow;
+    font-size: 2.3rem;
+    font-family: consolas;
+    font-weight: bolder;
+}
+
+.introduction-2 > h1 {
+    color: rgb(0, 255, 115);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 
+    'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 4.3rem;
+}
+
+.login-email {
+    padding: 0.5em;
+    border-radius: 15px;
+    background-color: rgb(86, 153, 145);
+    border: solid red;
+}
+
+::placeholder {
+    color: black;
+}
+
+.login-btn {
+    margin-left: 1em;
+    padding: 0.5em;
+    border-radius: 35px;
+    background-color: rgb(86, 153, 145);
+    border: solid red;
+}
+
+.login-btn:hover {
+    background-color: transparent;
+    color: white;
+    rotate: -10deg;
+}
+
+.main-body > img {
+    height: auto;
+    width: 70%;
+    max-width: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2em;
+    border-bottom-left-radius: 35px;
+    border-top-right-radius: 35px;
+    border: solid blue;
+}
+
+.main-body > h1, .services > h1 {
+    text-align: center;
+    margin-top: 1em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+     'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: chartreuse;
+}
+
+.main-body > h4, .services-header {
+    text-align: center;
+    font-size: 1.7rem;
+    color: rgb(5, 255, 105);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+}
+
+.main-body > p, .services-paragraph {
+    text-align: justify;
+    padding: 2em;
+}
+
+span {
+    font-size: 2rem;
+}
+
+.main-body > button, .services-btn {
+    padding: 0.5em;
+    border-radius: 35px;
+    background-color: rgb(86, 153, 145);
+    border: solid red;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.main-body > button:hover, .services-btn:hover {
+    background-color: transparent;
+    color: white;
+    rotate: -10deg;
+}
+
+.hire-me > h2{
+    color: rgb(240, 241, 246);
+    margin-top: 2em;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+hr {
+    margin-top: 0.5em;
+}
+
+footer {
+    background-color: rgb(28, 194, 227);
+}
+
+footer > h4 {
+    text-align: center;
+    padding-top: 2em;
+    padding-bottom: 2em;
+    color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer > h2 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: centre;
+}
+
+.icon {
+    width: 10%;
+    height: auto;
+    border-radius: 50%;
+}
+
+.icons {
+    width: 18%;
+    border-radius: 25px;
+}
+
+.icon:hover, .icons:hover {
+    transform: scale(1.5);
+    transition: 200ms;
+}
+
+#icons {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 1.6em;
+    padding-bottom: 2em;
+}
+
+@media only screen and (min-width: 768px) {
+    .hamburger, .cancel {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        background-color: transparent;
+    }
+
+    nav > ul {
+        display: flex;
+        margin-top: 1.6em;
+        position: absolute;
+        right: 0;
+    }
+
+
+    nav > ul > li > a {
+        font-size: 1rem;
+    }
+
+    .main-body > p, .services-paragraph {
+        text-align: justify;
+        font-size: 1.32rem;
+    }
+
+    .hire-me > h2{
+        font-size: 2rem;
+    }
+
+    .icon {
+        max-width: 10%;
+        height: auto;
+    }
+
+}
+
+@media only screen and (min-width: 1080px) {
+    .hamburger, .cancel {
+        display: none;
+    }
+
+    .introduction-2 > h4  {
+        font-size: 2.6rem;
+    }
+
+    .introduction-2 > h1 {
+        font-size: 5rem;
+    }
+
+    .introduction-2 > form {
+         display: flex; 
+         flex-direction: column;
+         justify-content: center;
+         line-height: 10em;
+    }
+
+    .main-body > img {
+        margin-left: 8%;
+        float: left;
+        margin-right: 6%;
+        height: 500px;
+        width: 470px;
+    }
+
+    .main-body > h1 {
+        font-size: 5rem;
+    }
+
+    .main-body > h4 {
+        font-size: 3rem;
+    }
+
+    .main-body {
+        margin-bottom: 10em;
+    }
+
+    .services > h1 {
+        font-size: 5rem;
+        margin-bottom: 1em;
+    }
+
+    .one {
+        width: 20%;
+        border: solid blue;
+        border-radius: 15px;
+        background-color: rgb(75, 61, 61);
+    }
+
+    .one > p {
+        padding: 2.4em;
+    }
+
+    .one > button {
+        margin-bottom: 3em;
+    }
+
+    .one > h3 {
+        margin-top: 1em;
+    }
+
+    .two {
+        display: flex;
+        justify-content: space-evenly;
+        padding-bottom: 4em;
+    }
+
+    .hire-me {
+        padding-bottom: 2em;
+    }
+
+    nav {
+        display: block;
+        background-color: transparent;
+    }
+
+    nav > ul {
+        display: flex;
+        margin-top: 1em;
+    }
+
+    .icon, .icons {
+        max-width: 6vh;
+        height: 6vh;
+    }
+
+    .footer-head {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 50%;
+        margin-bottom: 2em;
+        width: 65%;
+    }
+
+    .intro {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    hr {
+        display: none;
+    }
+}
+

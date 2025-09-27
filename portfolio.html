@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mr Crescent">
+    <meta name="description" content="This is just but a simple portfolio">
+    <meta name="date" content="15/05/2023">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="icon" href="./img/crescent.jpg" type="icon/x-axis"> 
+    <title>Mr Crescent</title>
+</head>
+<body>
+    <div  class="introduction">
+        <header>
+            <h1 class="logo">Portfolio</h1>
+
+            <img src="./img/hamburger-icon-4.png" alt="hambuger-btn" class="hamburger" onclick="showNav()">
+            <nav>
+                <img src="./img/cancel-icon-2.png" alt="cancel-btn" class="cancel" onclick="hideNav()">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">SERVICES</a></li>
+                    <li><a href="#">SKILLS</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                </ul>    
+            </nav>
+        </header>
+
+        <div class="intro">
+            <div class="introduction-2">
+                <h4>Hello, my name is</h4>
+                <h1>Mr Crescent</h1>
+                <h4>I am a WEB developer</h4>
+
+            </div>    
+            
+            <div class="introduction-2">
+                <form method="get" id="form">
+                    <label>
+                        <input type="text" placeholder="Enter your email" autocomplete="off" class="login-email">
+                    </label>
+
+                    <button type="submit" class="login-btn">Let us start over</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-body">
+        <img src="./img/My project.jpg" alt="My photo" title="Mr Crescent">
+
+        <h1>About Me</h1>
+        <h4>Developer and Designer</h4>
+        <p><span>I</span> am a front-end web developer. I can provide clean node and 
+        perfect node design. I also make the website more and more 
+        interactive with web animations. I can provide clear and 
+        understandable websites that is very much attractive to the user.
+        I can also update your website to the internet. A attractive 
+        website is ver attractive to the users despite the device they 
+        are using.</p>
+
+        <button>Let Us Talk</button>
+    </div>
+
+    <hr>
+
+    <div class="services">
+        <h1>My Services</h1>
+        <div class="two">
+            <div class="one">
+               <h3 class="services-header">Web Development</h3> 
+               <p class="services-paragraph"><span>E</span>very Website should be built with two primary goals.
+                Firstly, It needs to work across all devices. Secondly, 
+                It should be able to load and work as fast as possible.</p>
+
+                <button type="button" class="services-btn">Read More</button>
+            </div>
+
+            <div class="one">
+                <h3 class="services-header">What to do</h3>
+                <p class="services-paragraph"><span>Y</span>ou can start learning some front-end languages like HTML,
+                CSS AND JAVASCRIPT to continue. For bak-end, there are 
+                languages like Python and PHP</p>
+
+                <button type="button" class="services-btn">Read More</button>
+            </div>
+
+            <div class="one">
+                <h3 class="services-header">Where to start</h3>
+                <p class="services-paragraph"><span>Y</span>ou can start by downloading tutorials and notes to 
+                facilitate your learning.</p>
+
+                <button type="button" class="services-btn">Read More</button>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="hire-me">
+        <h2>Let me get you a beautiful website</h2>
+
+        <button type="button" class="services-btn">Hire Me</button>
+    </div>
+
+    <hr>
+
+    <footer>
+        <h4>&copy;Mr Crescent</h4>
+        <h2 class="footer-head">For more HTML, CSS and Javascript tutorials, click the link below to subscribe to get more directions.</h2>
+
+        <div id="icons">
+            <img src="./img/facebook.jpg" alt="facebook link" class="icon" title="facebook">
+            <img src="./img/instagram.jpg" alt="instagram link" class="icon" title="Instagram">
+            <img src="./img/skype.jpg" alt="skype link" class="icon" title="Skype">
+            <img src="./img/Twitter.jpg" alt="twitter link" class="icon" title="Twitter">
+            <img src="./img/whatsapp.jpg" alt="whatsapp link" class="icon" title="Whatsapp">
+            <img src="./img/Youtube.jpg" alt="youtube link" class="icons" title="YouTube">
+        </div>
+    </footer>
+  <script src="portfolio.js"></script>
+</body>
+</html>
